@@ -1,0 +1,34 @@
+/* public/style.css */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #0c0a1f;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    text-align: center;
+}
+
+.game-container {
+    padding: 40px;
+    background-color: #1a1832;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(76, 233, 255, 0.2);
+}
+
+.score-display {
+    font-size: 2em;
+    margin: 20px 0;
+}
+
+#planet {
+    width: 200px;
+    cursor: pointer;
+    transition: transform 0.1s ease;
+}
+
+#planet:active {
+    transform: scale(0.95); /* Visual feedback on click */
+}
